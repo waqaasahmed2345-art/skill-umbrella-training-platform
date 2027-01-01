@@ -6,6 +6,8 @@ Skill Umbrella is a professional training platform offering specialized courses 
 
 **Live Website:** [https://skillumbrella.com](https://skillumbrella.com)
 
+[![Skill Umbrella](https://res.cloudinary.com/dvpwxa5ne/image/upload/v1759405203/premium_photo-1664298829142-dfd18c23d794_nvt32w.avif)](https://skillumbrella.com)
+
 **Company:** [Cost Umbrella](https://costumbrella.com)
 
 ---
@@ -19,6 +21,8 @@ The platform focuses on practical learning, real-world industry insights, and pr
 Developed by Cost Umbrella, Skill Umbrella aims to deliver industry-focused training to professionals and organizations across Saudi Arabia and the wider GCC region.
 
 ---
+
+> **Request Repository Access:** Email [waqaasahmed2345@gmail.com](mailto:waqaasahmed2345@gmail.com?subject=Code%20Access%20Request%20-%20Keemah) with your GitHub username and company/purpose.
 
 ## **Key Features**
 
