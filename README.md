@@ -38,7 +38,7 @@ Developed by Cost Umbrella, Skill Umbrella aims to deliver industry-focused trai
 
 Skill Umbrella focuses on specialized professional training in the following areas:
 
-| Course | Description | Status |
+| Course | Description | 
 |---|---|---|
 | Bid Preparation | Learn to prepare structured, compliant, and competitive bids. 
 | Cost Planning | Develop practical knowledge of construction cost planning and cost estimation. 
