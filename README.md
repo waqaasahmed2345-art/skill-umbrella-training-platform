@@ -1,100 +1,174 @@
+# **Skill Umbrella – Professional Training Platform**
 
-Skill Umbrella -- Professional Training Platform
-Upskill. Compete. Succeed.
+**Upskill. Compete. Succeed.**
 
-Skill Umbrella is a professional training platform offering specialized
-courses in cost, bidding, tendering, and project management. The
-platform is designed to help professionals build practical,
-industry-relevant skills aligned with current market requirements.
+Skill Umbrella is a professional training platform offering specialized courses in **Cost Planning, Bid Preparation, Tendering, and Project Management**. The platform helps professionals develop practical, industry-relevant skills aligned with today's industry demands.
 
-Live Website: https://skillumbrella.com\
-Company: Cost Umbrella
-About the Platform
-Skill Umbrella provides a digital learning and course information
-experience for professionals looking to strengthen their capabilities in
-the construction and project management industries.
+**Live Website:** [https://skillumbrella.com](https://skillumbrella.com)
 
-The platform presents training programs, helps prospective learners
-explore course information, and supports communication through
-integrated email services and a custom chatbot.
+**Company:** [Cost Umbrella](https://costumbrella.com)
 
-Training content emphasizes practical learning, industry insights, and
-relevant professional standards, including RICS, PMI, and AACE where
-applicable.
-Key Features
-- Course Management and Discovery: Present professional training
-  programs and course information.
-- Responsive Web Experience: Access the platform across desktop,
-  tablet, and mobile devices.
-- Custom Chatbot: An integrated chatbot built to answer visitor
-  questions about the platform and its courses.
-- Database-Driven Auto Responses: The chatbot uses stored
-  information to provide automated responses to supported queries.
-- Email Service Integration: Support platform communication and
-  email-related workflows.
-- Stripe Payment Integration: Enable online payment processing
-  through Stripe.
-- Cloudinary Integration: Manage and deliver platform media and
-  image assets.
-- Course Enquiries: Help visitors find relevant course information
-  and connect with the training team.
-Courses
-The platform focuses on professional development in areas including:
-  Course                  Description             Status
-  Bid Preparation         Learn to prepare        In Progress
-structured, compliant,
-and competitive bids.   
+---
 
-  Cost Planning           Develop practical       In Progress
-knowledge of
-construction cost
-planning.               
+## **About the Platform**
 
-  Tendering               Understand tender       In Progress
-documentation and the
-tender evaluation
-process.                
-Additional professional Further training        Coming Soon
-courses                 programs planned for
-the platform.
-Please visit the live website for current course information and
-availability.
-Technology Stack
-Skill Umbrella is developed using the MERN stack:
+Skill Umbrella is a digital training platform developed to provide specialized professional courses for individuals working in the construction, cost management, and project management industries.
 
-  Layer              Technology
-  Frontend           React.js
-Backend            Node.js
-API Framework      Express.js
-Database           MongoDB
-Payments           Stripe
-Media Management   Cloudinary
-Email              Integrated email service
-Chatbot            Custom database-driven chatbot with automated responses
-Custom Chatbot
-A custom chatbot has been developed and integrated into the website to
-help visitors get answers to common questions.
+The platform focuses on practical learning, real-world industry insights, and professional development aligned with recognized international standards, including **RICS, PMI, and AACE**.
 
-Key capabilities include:
-- Responding to course and platform-related questions.
-- Retrieving response information from the database.
-- Providing automated answers to supported queries.
-- Helping visitors navigate available training information.
-Training Approach
-Skill Umbrella aims to combine professional knowledge with practical
-application through:
-- Industry-based examples and case studies.
-- Insights from experienced industry professionals.
-- Learning aligned with recognized professional standards where
-  relevant.
-- Training designed around current industry requirements.
-- In-person and online learning options, where offered.
-Live Platform
-Explore the website and available training information:
+Developed by Cost Umbrella, Skill Umbrella aims to deliver industry-focused training to professionals and organizations across Saudi Arabia and the wider GCC region.
 
-https://skillumbrella.com
-Organization
-Skill Umbrella is a training initiative by Cost Umbrella.
-- Skill Umbrella: https://skillumbrella.com
-- Cost Umbrella: https://costumbrella.com
-Skill Umbrella --- Upskill. Compete. Succeed.
+---
+
+## **Key Features**
+
+- **Professional Course Management:** Present and manage specialized training programs.
+- **Responsive Web Design:** Optimized experience across desktop, tablet, and mobile devices.
+- **Custom Chatbot Integration:** Interactive chatbot for answering visitor questions.
+- **Database-Driven Auto Responses:** Automatically retrieves relevant answers from the database based on user queries.
+- **Email Service Integration:** Integrated email functionality for platform communication.
+- **Stripe Payment Integration:** Secure online payment processing through Stripe.
+- **Cloudinary Integration:** Cloud-based image and media management.
+- **Course Enquiries:** Allows visitors to explore courses and get relevant information.
+- **Professional Training Information:** Detailed course descriptions and learning information.
+
+---
+
+## **Courses & Training Programs**
+
+Skill Umbrella focuses on specialized professional training in the following areas:
+
+| Course | Description | Status |
+|---|---|---|
+| Bid Preparation | Learn to prepare structured, compliant, and competitive bids. | In Progress |
+| Cost Planning | Develop practical knowledge of construction cost planning and cost estimation. | In Progress |
+| Tendering | Understand tender documentation, procurement processes, and tender evaluation. | In Progress |
+| Additional Courses | More professional training programs planned for future releases. | Coming Soon |
+
+---
+
+## **Why Choose Skill Umbrella?**
+
+- **Case-Driven Learning:** Practical learning based on real-world industry scenarios.
+- **Industry Experts:** Training developed with experienced professionals.
+- **Global Standards:** Learning aligned with RICS, PMI, and AACE frameworks where applicable.
+- **Professional Development:** Programs designed to meet current industry requirements.
+- **Flexible Learning:** In-person and online training options.
+- **GCC Market Focus:** Relevant professional training for the construction industry across the GCC region.
+
+---
+
+## **Custom Chatbot & Automation**
+
+A custom chatbot has been developed and integrated into the Skill Umbrella website to improve visitor engagement and provide automated assistance.
+
+**Key Capabilities:**
+
+- Interactive chatbot interface.
+- Database-driven response management.
+- Automated responses to frequently asked questions.
+- Course-related information and assistance.
+- Dynamic retrieval of stored responses.
+- Improved visitor support and website navigation.
+
+---
+
+## **Technology Stack**
+
+Skill Umbrella is developed using the **MERN Stack**.
+
+| Technology | Purpose |
+|---|---|
+| MongoDB | NoSQL Database |
+| Express.js | Backend API Framework |
+| React.js | Frontend Development |
+| Node.js | Server-Side Runtime |
+| Stripe | Online Payment Integration |
+| Cloudinary | Image and Media Management |
+| Email Service | Automated Email Communication |
+| Custom Chatbot | Database-Driven Automated Responses |
+
+---
+
+## **System Architecture**
+
+The application follows a MERN-based architecture, connecting the React frontend with the Node.js and Express backend and MongoDB database.
+
+```text
+       SKILL UMBRELLA PLATFORM
+                 |
+          React Frontend
+                 |
+          REST API Requests
+                 |
+          Node.js / Express
+                 |
+          -----------------
+          |       |       |
+       MongoDB  Stripe  Cloudinary
+          |
+    Chatbot Responses
+          |
+    Automated Assistance
+
+       Email Service
+```
+
+---
+
+## **Third-Party Integrations**
+
+### **Stripe Payment Gateway**
+Integrated Stripe payment functionality to support online payment processing.
+
+### **Cloudinary**
+Used for cloud-based image and media asset management.
+
+### **Email Service**
+Integrated email functionality to support communication and automated email workflows.
+
+### **Database-Driven Chatbot**
+A custom chatbot connected with the application database to retrieve stored information and generate automated responses to supported user queries.
+
+---
+
+## **Live Website & Resources**
+
+| Resource | Link |
+|---|---|
+| Live Website | [Skill Umbrella](https://skillumbrella.com) |
+| Company Website | [Cost Umbrella](https://costumbrella.com) |
+| Developer GitHub | [GitHub Profile](https://github.com/waqaasahmed2345-art) |
+
+---
+
+## **Project Highlights**
+
+- Full-stack MERN application development.
+- Professional course and training platform.
+- Responsive React-based user interface.
+- RESTful API integration.
+- MongoDB database management.
+- Stripe payment gateway integration.
+- Cloudinary media management.
+- Email service integration.
+- Custom chatbot with database-driven automated responses.
+- GCC-focused professional training platform.
+
+---
+
+## **Contact & Portfolio**
+
+**Developer:** Waqas Ahmed
+
+**GitHub:** [waqaasahmed2345-art](https://github.com/waqaasahmed2345-art)
+
+**Email:** waqaasahmed2345@gmail.com
+
+**Organization:** [Cost Umbrella](https://costumbrella.com)
+
+**Platform:** [Skill Umbrella](https://skillumbrella.com)
+
+---
+
+**Skill Umbrella — Upskill. Compete. Succeed.**
